@@ -1,0 +1,26 @@
+server:
+  port: 8093
+
+spring:
+  application:
+    name: payment-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5436/payment_db
+    username: admin
+    password: admin123!
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: payment-service-group
+      auto-offset-reset: earliest
+
+kafka:
+  topics:
+    user-created: user-created-topic
