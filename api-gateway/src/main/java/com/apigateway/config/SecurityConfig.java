@@ -14,7 +14,7 @@ public class SecurityConfig {
         http
                 .csrf(ServerHttpSecurity.CsrfSpec::disable)
                 .authorizeExchange(exchanges -> exchanges
-                        .anyExchange().permitAll()  // ← JwtFilter handles auth, not Spring Security
+                        .anyExchange().permitAll()
                 );
 
         return http.build();

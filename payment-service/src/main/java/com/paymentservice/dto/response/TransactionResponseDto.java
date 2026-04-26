@@ -21,5 +21,4 @@ public class TransactionResponseDto {
     private BigDecimal refundedAmount;
     private BigDecimal refundableAmount;
     private UUID referenceTransactionId;
-    private LocalDateTime createdAt;
 }
